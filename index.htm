@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>可愛風 GIT 教學</title>
+<style>
+    body {
+        font-family: "Microsoft JhengHei", sans-serif;
+        background: #fff4fb;
+        margin: 0;
+        padding: 0;
+        color: #444;
+    }
+
+    header {
+        background: #ffb6d9;
+        padding: 25px;
+        text-align: center;
+        color: white;
+        font-size: 32px;
+        letter-spacing: 2px;
+        font-weight: bold;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .container {
+        padding: 20px 30px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 12px;
+        border: 2px solid #ffd5eb;
+        box-shadow: 0 4px 10px rgba(255,182,217,0.3);
+        transition: transform .2s;
+    }
+
+    .card:hover {
+        transform: scale(1.02);
+    }
+
+    h2 {
+        color: #ff6fae;
+        margin-top: 0;
+    }
+
+    code {
+        background: #ffe6f3;
+        padding: 4px 6px;
+        border-radius: 5px;
+        font-size: 15px;
+        display: inline-block;
+        margin-top: 6px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #999;
+    }
+
+    a.download-btn {
+        display: inline-block;
+        background: #ff6fae;
+        color: white;
+        padding: 12px 20px;
+        margin-top: 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a.download-btn:hover {
+        background: #ff3b96;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    🌸 可愛風 GIT 指令小教室 🌸
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📌 Git Add</h2>
+        <p>將檔案加入暫存區（Stage），準備提交。</p>
+        <code>git add .</code><br>
+        <code>git add <檔案名></code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Commit</h2>
+        <p>提交暫存區的變更，形成新的版本紀錄。</p>
+        <code>git commit -m "說明訊息"</code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Push</h2>
+        <p>將本地端 commit 推送到遠端倉庫（例如 GitHub）。</p>
+        <code>git push origin main</code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Pull</h2>
+        <p>從遠端拉取最新內容，並合併到本地。</p>
+        <code>git pull</code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Checkout</h2>
+        <p>切換分支或回到某個歷史版本。</p>
+        <code>git checkout <分支名稱></code><br>
+        <code>git checkout <commit_id></code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Revert</h2>
+        <p>建立一個新的 commit，用來反轉某次修改，保留歷史紀錄。</p>
+        <code>git revert <commit_id></code>
+    </div>
+
+    <div class="card">
+        <h2>📌 Git Merge</h2>
+        <p>把其他分支的變更合併到目前分支。</p>
+        <code>git merge <分支名稱></code>
+    </div>
+
+    <center>
+        <a href="git-tutorial.html" download="git-tutorial.html" class="download-btn">⬇ 下載此網頁 HTML</a>
+    </center>
+
+</div>
+
+<footer>
+    © 2025 可愛版 GIT 小教室
+</footer>
+
+</body>
+</html>
